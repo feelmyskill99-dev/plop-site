@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PLOP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="plop.png" alt="PLOP" class="plop-img" />
+      <h1>no thoughts.<br>just plop.</h1>
+    </section>
+
+    <!-- WHAT IS -->
+    <section class="block">
+      <p>plop appeared without a reason.</p>
+      <p>sometimes market goes up.<br>sometimes it goes down.</p>
+      <p>plop stays plop.</p>
+    </section>
+
+    <!-- LEGEND -->
+    <section class="block">
+      <p>PLOP didn’t launch.<br>PLOP didn’t plan.<br>PLOP just happened.</p>
+      <p>no roadmap.<br>no utility.<br>no promises.</p>
+      <p>if you’re here —<br>you’re already plop.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="block faq">
+      <p><strong>what is this?</strong><br>plop.</p>
+      <p><strong>is this serious?</strong><br>no.</p>
+      <p><strong>is this financial advice?</strong><br>this is plop.</p>
+      <p><strong>why does this exist?</strong><br>sometimes things plop.</p>
+      <p><strong>what happens next?</strong><br>probably plop.</p>
+    </section>
+
+    <!-- LINKS -->
+    <section class="links">
+      <a href="#" target="_blank">x</a>
+      <a href="#" target="_blank">telegram</a>
+      <a href="#" target="_blank">four.meme</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>this site promises nothing.</p>
+    </footer>
+
+  </main>
+
+<script>
+  let plopCount = 0;
+  const plopImg = document.querySelector('.plop-img');
+
+  plopImg.addEventListener('click', () => {
+    plopCount++;
+    if (plopCount === 5) {
+      alert('plop');
+      plopCount = 0;
+    }
+  });
+</script>
+
+</body>
+</html>
